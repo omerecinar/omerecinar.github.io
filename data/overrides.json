@@ -1,0 +1,104 @@
+{
+  "_aciklama": "Scholar CSV'sinde bulunmayan bilgileri burada tamamlarsın. Anahtar: yayın başlığının ilk kelimeleri (büyük/küçük harf ve noktalama önemsiz). category: journal_intl | journal_natl | conf_intl | conf_natl | book | thesis. _yazar_adlari: Scholar'ın Türkçe karaktersiz yazdığı soyadlarını düzeltir. Kategori yazmazsan betik CSV'ye bakarak kendisi tahmin eder. doi: ORCID'de yoksa kullanılır (ORCID'deki DOI her zaman önceliklidir). index: CV'deki indeks bilgisi. selected: true/false ile ana sayfadaki Seçilmiş yayınlar listesine elle ekle/çıkar (varsayılan: atıf almış olanlar).",
+
+  "_yazar_adlari": { "Gunes": "Güneş", "Guldemir": "Güldemir", "Ergun": "Ergün", "Okumus": "Okumuş" },
+
+  "Implementation of an Augmented Reality Application for Basic Electrical Circuits": {
+    "category": "conf_intl",
+    "event": "International Conference on Technology, Engineering and Science (IConTES 2022), Antalya, Türkiye"
+  },
+  "Artırılmış Gerçeklik Teknolojisinin Temel Elektrik Devreleri": {
+    "url": "https://gcris.ktun.edu.tr/entities/publication/08a42c46-369d-44ec-8526-c4485f16e354",
+    "category": "thesis",
+    "thesis": { "tr": "Yüksek Lisans Tezi", "en": "MSc Thesis" },
+    "note": { "tr": "Danışman: Prof. Dr. Salih Güneş", "en": "Supervisor: Prof. Salih Güneş" }
+  },
+  "Using augmented reality to enhance learning and understanding": {
+    "category": "conf_intl",
+    "event": "ICVR 2023, Xianyang, China"
+  },
+  "A comparative study: Augmented and virtual reality applications": {
+    "category": "conf_intl",
+    "event": "VISIGRAPP 2024 – HUCAPP, Rome, Italy",
+    "award": { "tr": "En İyi Poster Ödülü", "en": "Best Poster Award" }
+  },
+  "AI-powered VR for enhanced learning compared to traditional methods": {
+    "category": "journal_intl",
+    "index": ["SCI-E", "Scopus"]
+  },
+  "Augmented Reality, Virtual Reality, and Artificial Intelligence to Enhance": {
+    "category": "thesis",
+    "thesis": { "tr": "Doktora Tezi", "en": "PhD Thesis" },
+    "venue": "Queen's University Belfast",
+    "note": { "tr": "Danışmanlar: Prof. Dr. Karen Rafferty, Doç. Dr. David Cutting, Prof. Dr. Hui Wang", "en": "Supervisors: Prof. Karen Rafferty, Assoc. Prof. David Cutting, Prof. Hui Wang" }
+  },
+  "50 Soruda Artırılmış, Sanal ve Karma Gerçeklik": {
+    "url": "https://www.palmeyayinevi.com/50-soruda-artirilmis-sanal-ve-karma-gerceklIk",
+    "category": "book",
+    "venue": "Palme Yayın Dağıtım, Ankara",
+    "isbn": "9786255600165"
+  },
+  "Measurement of virtual reality experiences through electroencephalography": {
+    "category": "conf_intl",
+    "event": "UBMK 2025, İstanbul, Türkiye"
+  },
+  "From Prompt Engineering to Context Engineering": {
+    "category": "conf_intl",
+    "event": "IISEC 2026, Ankara, Türkiye"
+  },
+  "Integrating Chatbots into Virtual Reality with Generative AI": {
+    "category": "conf_intl",
+    "doi": "10.5220/0014329300004728",
+    "event": "GRIVAPP 2026, Marbella, Spain",
+    "publisher": "SciTePress"
+  },
+  "Virtual Reality Exposure Therapy: A Systematic Review": {
+    "category": "journal_intl",
+    "doi": "10.3389/frvir.2026.1826777",
+    "index": ["ESCI", "Scopus"]
+  },
+  "Survival Outcomes and Machine Learning-Based Prediction of 12-Month Mortality in Glioblastoma": {
+    "category": "journal_intl",
+    "index": ["SCI-E", "Scopus"]
+  },
+  "Confidence and Uncertainty Aware Deep Learning": {
+    "category": "journal_intl",
+    "doi": "10.3389/fpls.2026.1839652",
+    "index": ["SCI-E", "Scopus"]
+  },
+  "VR-Enhanced Engineering Education: A Systematic Review": {
+    "category": "journal_intl",
+    "doi": "10.46328/ijte.8380",
+    "index": ["ESCI"]
+  },
+  "Pandemic-Era Stage Migration, Registry-Recorded Primary-Site Surgery": {
+    "category": "journal_intl",
+    "index": ["ESCI", "Scopus"]
+  },
+  "Savunma Sanayisinde Sanal Gerçeklik Temelli Simülasyon": {
+    "url": "assets/papers/cinar-2026-savtek-vr-bibliyometrik.pdf",
+    "category": "conf_natl",
+    "event": "SAVTEK 2026, Ankara, Türkiye"
+  },
+  "Real-Time Object Detection for Visually Impaired Individuals": {
+    "category": "journal_natl",
+    "index": ["TR Dizin"]
+  },
+  "Stage Migration, Treatment Patterns, and Machine Learning-Based Prediction": {
+    "category": "journal_intl",
+    "publisher": "MDPI",
+    "index": ["SCI-E", "Scopus"]
+  },
+  "Sarcasm-Aware Sentiment Analysis": {
+    "category": "conf_intl",
+    "doi": "10.1109/UBMK71847.2026.11745274",
+    "event": "UBMK 2026, İstanbul, Türkiye"
+  },
+  "Farklı gerçeklikte simülasyonla eğitim yöntemlerinin": {
+    "url": "assets/papers/ozsaban-2026-trakeal-aspirasyon-simulasyon.pdf",
+    "category": "conf_intl",
+    "event": "Antalya, Türkiye, 2–5 Aralık 2026",
+    "award": { "tr": "Sözel Bildiri İkincilik Ödülü", "en": "Second Prize, Oral Presentation" },
+    "note": { "tr": "Özet bildiri", "en": "Abstract" }
+  }
+}
