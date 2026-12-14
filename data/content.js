@@ -47,7 +47,7 @@ window.SITE = {
     ],
     en: [
       "Dr. Ömer Emin Çınar completed his BSc in Electrical and Electronics Engineering at Selçuk University in 2018. In the same year he began his MSc in Electrical and Electronics Engineering at Konya Technical University, which he completed in 2020 with the thesis “Application of Augmented Reality Technology to Basic Electrical Circuits”, supervised by Prof. Salih Güneş. He was then awarded the Turkish Ministry of National Education's YLSY (Study Abroad) scholarship to pursue a PhD in virtual and augmented reality technologies, and received his PhD in 2024 from the School of Electronics, Electrical Engineering and Computer Science at Queen's University Belfast, UK, with the thesis “Augmented Reality, Virtual Reality, and Artificial Intelligence to Enhance Programming Comprehension”, supervised by Prof. Karen Rafferty, Assoc. Prof. David Cutting and Prof. Hui Wang.",
-      "Since March 2025 he has been an Assistant Professor in the Computer Hardware Division of the Department of Computer Engineering at Recep Tayyip Erdoğan University. He has been a visiting lecturer at the Technical Faculty of IT and Design, Aalborg University, and since June 2026 he has also been a visiting lecturer at the School of Electronics, Electrical Engineering and Computer Science, Queen's University Belfast. He has published articles in international peer-reviewed journals, conference papers and a book (50 Soruda Artırılmış, Sanal ve Karma Gerçeklik). His main research interests are augmented and virtual reality, human-computer interaction, artificial intelligence, natural language processing and machine learning."
+      "Since March 2025 he has been an Assistant Professor in the Computer Hardware Division of the Department of Computer Engineering at Recep Tayyip Erdoğan University. He has been a visiting scholar at the Technical Faculty of IT and Design, Aalborg University, and since June 2026 he has also been a visiting scholar at the School of Electronics, Electrical Engineering and Computer Science, Queen's University Belfast. He has published articles in international peer-reviewed journals, conference papers and a book (50 Soruda Artırılmış, Sanal ve Karma Gerçeklik). His main research interests are augmented and virtual reality, human-computer interaction, artificial intelligence, natural language processing and machine learning."
     ]
   },
 
@@ -60,10 +60,10 @@ window.SITE = {
   ],
 
   positions: [
-    { years: "2025 –", tr: "Dr. Öğretim Üyesi, RTEÜ Bilgisayar Mühendisliği Bölümü, Bilgisayar Donanımı Anabilim Dalı", en: "Assistant Professor, RTEÜ Department of Computer Engineering, Computer Hardware Division" },
-    { years: "2025 –", tr: "Müdür Yardımcısı, RTEÜ Uzaktan Eğitim Uygulama ve Araştırma Merkezi", en: "Deputy Director, RTEÜ Distance Education Application and Research Center" },
-    { years: "2026 –", tr: "Misafir Öğretim Üyesi, Queen's University Belfast, School of EEECS", en: "Visiting Lecturer, Queen's University Belfast, School of EEECS" },
-    { years: "2026", tr: "Misafir Öğretim Üyesi, Aalborg University, Department of Architecture, Design and Media Technology", en: "Visiting Lecturer, Aalborg University, Department of Architecture, Design and Media Technology" }
+    { years: "2025 –", tr: "Dr. Öğretim Üyesi, RTEÜ Bilgisayar Mühendisliği Bölümü, Bilgisayar Donanımı Anabilim Dalı", en: "Assistant Professor, RTEU Department of Computer Engineering, Computer Hardware Division" },
+    { years: "2025 –", tr: "Müdür Yardımcısı, RTEÜ Uzaktan Eğitim Uygulama ve Araştırma Merkezi", en: "Deputy Director, RTEU Distance Education Application and Research Center" },
+    { years: "2026 –", tr: "Misafir Öğretim Üyesi, Queen's University Belfast, School of EEECS", en: "Visiting Scholar, Queen's University Belfast, School of EEECS" },
+    { years: "2026", tr: "Misafir Öğretim Üyesi, Aalborg University, Department of Architecture, Design and Media Technology", en: "Visiting Scholar, Aalborg University, Department of Architecture, Design and Media Technology" }
   ],
 
   education: [
