@@ -120,7 +120,7 @@ window.PUBLICATIONS = {
    "index": [],
    "award": {
     "tr": "Sözel Bildiri İkincilik Ödülü",
-    "en": "Second Prize, Oral Presentation"
+    "en": "Second Award, Oral Presentation"
    },
    "thesis": null,
    "note": {

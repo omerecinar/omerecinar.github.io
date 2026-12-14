@@ -73,9 +73,10 @@ window.SITE = {
   ],
 
   awards: [
-    { years: "2026", tr: "Sözel Bildiri İkincilik Ödülü — 5. Uluslararası 11. Ulusal Yoğun Bakım Hemşireliği Kongresi, Antalya", en: "Second Prize for Oral Presentation — 5th International & 11th National Intensive Care Nursing Congress, Antalya" },
-    { years: "2024", tr: "En İyi Poster Ödülü — HUCAPP, VISIGRAPP 2024, Roma", en: "Best Poster Award — HUCAPP, VISIGRAPP 2024, Rome" },
-    { years: "2021 – 2024", tr: "Yurt Dışı Lisansüstü Eğitim Bursu (YLSY), Millî Eğitim Bakanlığı", en: "Graduate Study Abroad Scholarship (YLSY), Turkish Ministry of National Education" }
+    { years: "2026", tr: "Sözel Bildiri İkincilik Ödülü — 5. Uluslararası 11. Ulusal Yoğun Bakım Hemşireliği Kongresi, Antalya", en: "Second Award for Oral Presentation — 5th International & 11th National Intensive Care Nursing Congress, Antalya" },
+    { years: "2024", tr: "En İyi Poster Ödülü — 8th International Conference on Human Computer Interaction Theory and Applications (HUCAPP/VISIGRAPP), Roma, İtalya", en: "Best Poster Award — 8th International Conference on Human Computer Interaction Theory and Applications (HUCAPP/VISIGRAPP), Rome, Italy" },
+    { years: "2023", tr: "En İyi İkinci Poster Ödülü — EEECS Research Society Poster Presentation Competition, Queen’s University Belfast, Belfast, Birleşik Krallık", en: "Second Best Poster Award — EEECS Research Society Poster Presentation Competition, Queen’s University Belfast, Belfast, UK" },
+    { years: "2021 – 2024", tr: "Yurt Dışı Lisansüstü Öğrenim Doktora Bursu (YLSY) — T.C. Millî Eğitim Bakanlığı", en: "Study Abroad Doctoral Scholarship (YLSY) — Ministry of National Education, Republic of Türkiye" }
   ],
 
   projects: [
