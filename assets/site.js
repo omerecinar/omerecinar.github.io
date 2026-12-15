@@ -194,7 +194,7 @@
   /* ---------- çiz ---------- */
   function render() {
     document.documentElement.lang = lang;
-    document.title = page === "home" ? `${t(S.title)} ${S.name}` : `${t(UI.nav[page])} · ${S.name}`;
+    document.title = page === "home" ? `${t(S.titleShort || S.title)} ${S.name}` : `${t(UI.nav[page])} · ${S.name}`;
     document.getElementById("app").innerHTML = header() + `<main class="wrap">${(R[page] || R.home)()}</main>` + footer();
     document.getElementById("lang").onclick = () => { lang = lang === "tr" ? "en" : "tr"; try { localStorage.setItem("lang", lang); } catch (e) {} render(); };
     if (page === "publications") {
