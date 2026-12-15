@@ -15,6 +15,7 @@
     about: { tr: "Hakkımda", en: "About" },
     interests: { tr: "Araştırma alanları", en: "Research interests" },
     metrics: { tr: "Bilimsel etki", en: "Research impact" },
+    mCite: { tr: "Atıf", en: "Citation" }, mH: { tr: "H-İndeks", en: "H-Index" }, mI10: { tr: "İ10-İndeks", en: "I10-Index" },
     pubs: { tr: "yayın", en: "publications" }, cites: { tr: "atıf", en: "citations" },
     asOf: { tr: "CV'deki değerler", en: "Figures from CV" },
     recent: { tr: "Seçilmiş yayınlar", en: "Selected publications" },
@@ -119,12 +120,15 @@
   R.home = () => {
     // Seçilmiş yayınlar: atıf almış (OpenAlex) ya da overrides.json'da "selected": true olan, tez olmayan yayınlar; yeniden eskiye
     const recent = P.items.filter((p) => p.category !== "thesis" && (p.selected ?? (p.citations > 0))).sort((a, b) => (b.year || 0) - (a.year || 0));
-    const metrics = M.sources.filter((s) => s.citations != null).map((s) => `
+    const num = (n) => Number(n).toLocaleString(lang === "tr" ? "tr-TR" : "en-US");
+    const metrics = M.sources.filter((s) => s.citations != null).map((s) => {
+      const cols = [[UI.mCite, s.citations], [UI.mH, s.h], [UI.mI10, s.i10]].filter(([, v]) => v != null);
+      return `
       <a class="metric" href="${esc(s.url)}" target="_blank" rel="noopener">
         <span class="m-src">${esc(s.label)}</span>
-        <span class="m-big">${s.citations}<small> ${t(UI.cites)}</small></span>
-        <span class="m-sub">${[s.pubs != null ? `${s.pubs} ${t(UI.pubs)}` : "", s.h != null ? `h-index ${s.h}` : "", s.i10 != null ? `i10 ${s.i10}` : ""].filter(Boolean).join(" · ")}</span>
-      </a>`).join("");
+        <span class="m-cols">${cols.map(([l, v]) => `<span class="m-col"><span class="m-lab">${t(l)}</span><span class="m-big">${num(v)}</span></span>`).join("")}</span>
+      </a>`;
+    }).join("");
     return `
       <section class="hero">
         <div class="avatar">${S.photo ? `<img src="${esc(S.photo)}" alt="${esc(S.name)}">` : `<span>${esc(initials)}</span>`}</div>
@@ -190,7 +194,7 @@
   /* ---------- çiz ---------- */
   function render() {
     document.documentElement.lang = lang;
-    document.title = page === "home" ? `${S.name} · ${t(S.title)}` : `${t(UI.nav[page])} · ${S.name}`;
+    document.title = page === "home" ? `${t(S.title)} ${S.name}` : `${t(UI.nav[page])} · ${S.name}`;
     document.getElementById("app").innerHTML = header() + `<main class="wrap">${(R[page] || R.home)()}</main>` + footer();
     document.getElementById("lang").onclick = () => { lang = lang === "tr" ? "en" : "tr"; try { localStorage.setItem("lang", lang); } catch (e) {} render(); };
     if (page === "publications") {
