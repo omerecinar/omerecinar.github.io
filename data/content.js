@@ -32,13 +32,16 @@ window.SITE = {
   },
 
   links: [
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/omeremincinar/" },
     { label: "ORCID", url: "https://orcid.org/0000-0002-4422-4482" },
     { label: "Google Scholar", url: "https://scholar.google.com/citations?user=RjI84SwAAAAJ" },
     { label: "Scopus", url: "https://www.scopus.com/authid/detail.uri?authorId=58072678100" },
     { label: "Web of Science", url: "https://www.webofscience.com/wos/author/record/MVV-2061-2025" },
     { label: "ResearchGate", url: "https://www.researchgate.net/profile/Omer-Emin-Cinar" },
     { label: "YÖK Akademik", url: "https://akademik.yok.gov.tr/academician-details?authorGuidId=0C2EA398C5E65549" },
-    { label: "GitHub", url: "https://github.com/omerecinar" }
+    { label: "GitHub", url: "https://github.com/omerecinar" },
+    { label: "AVESİS", url: "https://avesis.erdogan.edu.tr/omeremin.cinar" },
+    { label: "PURE", url: "https://pure.qub.ac.uk/en/persons/omer-emin-cinar/" }
   ],
 
   bio: {
