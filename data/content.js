@@ -12,6 +12,7 @@ window.SITE = {
   orcid: "0000-0002-4422-4482",
 
   title: { tr: "Dr. Öğr. Üyesi", en: "Assistant Professor" },
+  titleShort: { tr: "Dr. Öğr. Üyesi", en: "Asst. Prof." }, // tarayıcı sekmesinde görünen unvan
   // Her satır: kurum adı (url ile köprülenir) + birim bilgisi
   affiliation: [
     { url: "https://avesis.erdogan.edu.tr/omeremin.cinar",
