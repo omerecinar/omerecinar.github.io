@@ -36,7 +36,7 @@ window.SITE = {
     { label: "Scopus", url: "https://www.scopus.com/authid/detail.uri?authorId=58072678100" },
     { label: "Web of Science", url: "https://www.webofscience.com/wos/author/record/MVV-2061-2025" },
     { label: "ResearchGate", url: "https://www.researchgate.net/profile/Omer-Emin-Cinar" },
-    { label: "AVESİS", url: "https://avesis.erdogan.edu.tr/omeremin.cinar" },
+    { label: "YÖK Akademik", url: "https://akademik.yok.gov.tr/academician-details?authorGuidId=0C2EA398C5E65549" },
     { label: "GitHub", url: "https://github.com/omerecinar" }
   ],
 
