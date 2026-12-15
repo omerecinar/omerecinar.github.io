@@ -149,7 +149,7 @@
       </div>
       ${section(UI.recent, `<ol class="pubs">${recent.map((p) => pubItem(p, true)).join("")}</ol><p><a class="more" href="publications.html">${t(UI.allPubs)} →</a></p>`)}
       ${section(UI.awards, timeline(S.awards))}
-      ${section(UI.contact, `<p>${(S.emails || [S.email]).map((m) => `<a href="mailto:${esc(m)}">${esc(m)}</a>`).join("<br>")}<br>${esc(t(S.office))}</p>`)}`;
+      ${section(UI.contact, `<p>${(S.emails || [S.email]).map((m) => `<a href="mailto:${esc(m)}">${esc(m)}</a>`).join(" · ")}${(() => { const li = S.links.find((l) => l.label === "LinkedIn"); return li ? `<br><a href="${esc(li.url)}" target="_blank" rel="noopener">${esc(li.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}</a>` : ""; })()}<br>${esc(t(S.office))}</p>`)}`;
   };
 
   R.publications = () => {
