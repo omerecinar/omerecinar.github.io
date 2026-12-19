@@ -1,9 +1,10 @@
 {
-  "_aciklama": "Scholar CSV'sinde bulunmayan bilgileri burada tamamlarsın. Anahtar: yayın başlığının ilk kelimeleri (büyük/küçük harf ve noktalama önemsiz). category: journal_intl | journal_natl | conf_intl | conf_natl | book | thesis. _yazar_adlari: Scholar'ın Türkçe karaktersiz yazdığı soyadlarını düzeltir. Kategori yazmazsan betik CSV'ye bakarak kendisi tahmin eder. doi: ORCID'de yoksa kullanılır (ORCID'deki DOI her zaman önceliklidir). index: CV'deki indeks bilgisi. selected: true/false ile ana sayfadaki Seçilmiş yayınlar listesine elle ekle/çıkar (varsayılan: atıf almış olanlar).",
+  "_aciklama": "Scholar CSV'sinde bulunmayan bilgileri burada tamamlarsın. Anahtar: yayın başlığının ilk kelimeleri (büyük/küçük harf ve noktalama önemsiz). category: journal_intl | journal_natl | conf_intl | conf_natl | book | thesis. _yazar_adlari: Scholar'ın Türkçe karaktersiz yazdığı soyadlarını düzeltir. Kategori yazmazsan betik CSV'ye bakarak kendisi tahmin eder. doi: ORCID'de yoksa kullanılır (ORCID'deki DOI her zaman önceliklidir). index: CV'deki indeks bilgisi. selected: true/false ile ana sayfadaki Seçilmiş yayınlar listesine elle ekle/çıkar (varsayılan: atıf almış olanlar); selectedOrder: 1, 2… o listede en üste sabitler.",
 
   "_yazar_adlari": { "Gunes": "Güneş", "Guldemir": "Güldemir", "Ergun": "Ergün", "Okumus": "Okumuş" },
 
   "Implementation of an Augmented Reality Application for Basic Electrical Circuits": {
+    "selected": false,
     "category": "conf_intl",
     "event": "International Conference on Technology, Engineering and Science (IConTES 2022), Antalya, Türkiye"
   },
@@ -67,6 +68,7 @@
     "index": ["SCI-E", "Scopus"]
   },
   "VR-Enhanced Engineering Education: A Systematic Review": {
+    "selected": true, "selectedOrder": 1,
     "category": "journal_intl",
     "doi": "10.46328/ijte.8380",
     "index": ["ESCI"]
@@ -85,6 +87,7 @@
     "index": ["TR Dizin"]
   },
   "Stage Migration, Treatment Patterns, and Machine Learning-Based Prediction": {
+    "selected": true, "selectedOrder": 2,
     "category": "journal_intl",
     "publisher": "MDPI",
     "index": ["SCI-E", "Scopus"]

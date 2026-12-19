@@ -1,7 +1,7 @@
 /* OTOMATİK ÜRETİLDİ – elle düzenleme. Değişiklik için data/scholar_citations.csv ve data/overrides.json
    dosyalarını düzenleyip `python3 tools/build_publications.py` çalıştır. */
 window.PUBLICATIONS = {
- "generated": "2026-12-14",
+ "generated": "2026-12-19",
  "sources": {
   "list": "Google Scholar CSV",
   "doi": "ORCID 0000-0002-4422-4482"
@@ -35,7 +35,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 0,
-   "selected": null
+   "selected": true,
+   "selectedOrder": 1
   },
   {
    "id": "p13",
@@ -78,7 +79,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 2,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p20",
@@ -128,7 +130,8 @@ window.PUBLICATIONS = {
     "en": "Abstract"
    },
    "citations": null,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p9",
@@ -160,7 +163,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 2,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p10",
@@ -196,7 +200,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 0,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p15",
@@ -235,7 +240,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 0,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p17",
@@ -277,7 +283,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 0,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p19",
@@ -309,7 +316,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 0,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p16",
@@ -337,7 +345,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": null,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p18",
@@ -372,7 +381,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 0,
-   "selected": null
+   "selected": true,
+   "selectedOrder": 2
   },
   {
    "id": "p12",
@@ -411,7 +421,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 0,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p11",
@@ -442,7 +453,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 0,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p7",
@@ -470,7 +482,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": null,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p8",
@@ -498,7 +511,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 1,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p4",
@@ -541,7 +555,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 5,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p5",
@@ -583,8 +598,9 @@ window.PUBLICATIONS = {
    "award": null,
    "thesis": null,
    "note": null,
-   "citations": 55,
-   "selected": null
+   "citations": 56,
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p6",
@@ -618,7 +634,8 @@ window.PUBLICATIONS = {
     "en": "Supervisors: Prof. Karen Rafferty, Assoc. Prof. David Cutting, Prof. Hui Wang"
    },
    "citations": null,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p3",
@@ -658,7 +675,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 5,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   },
   {
    "id": "p1",
@@ -690,7 +708,8 @@ window.PUBLICATIONS = {
    "thesis": null,
    "note": null,
    "citations": 1,
-   "selected": null
+   "selected": false,
+   "selectedOrder": null
   },
   {
    "id": "p2",
@@ -724,7 +743,8 @@ window.PUBLICATIONS = {
     "en": "Supervisor: Prof. Salih Güneş"
    },
    "citations": null,
-   "selected": null
+   "selected": null,
+   "selectedOrder": null
   }
  ]
 };
