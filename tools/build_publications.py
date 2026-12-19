@@ -139,6 +139,7 @@ def main():
             "note": ov.get("note"),
             "citations": None,
             "selected": ov.get("selected"),
+            "selectedOrder": ov.get("selectedOrder"),
         })
 
     items.sort(key=lambda p: (-(p["year"] or 0), p["title"]))
