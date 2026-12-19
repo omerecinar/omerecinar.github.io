@@ -119,7 +119,7 @@
   const R = {};
   R.home = () => {
     // Seçilmiş yayınlar: atıf almış (OpenAlex) ya da overrides.json'da "selected": true olan, tez olmayan yayınlar; yeniden eskiye
-    const recent = P.items.filter((p) => p.category !== "thesis" && (p.selected ?? (p.citations > 0))).sort((a, b) => (b.year || 0) - (a.year || 0));
+    const recent = P.items.filter((p) => p.category !== "thesis" && (p.selected ?? (p.citations > 0))).sort((a, b) => (a.selectedOrder ?? 99) - (b.selectedOrder ?? 99) || (b.year || 0) - (a.year || 0));
     const num = (n) => Number(n).toLocaleString(lang === "tr" ? "tr-TR" : "en-US");
     const metrics = M.sources.filter((s) => s.citations != null).map((s) => {
       const cols = [[UI.mCite, s.citations], [UI.mH, s.h], [UI.mI10, s.i10]].filter(([, v]) => v != null);
