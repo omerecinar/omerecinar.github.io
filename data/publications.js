@@ -1,7 +1,7 @@
 /* OTOMATİK ÜRETİLDİ – elle düzenleme. Değişiklik için data/scholar_citations.csv ve data/overrides.json
    dosyalarını düzenleyip `python3 tools/build_publications.py` çalıştır. */
 window.PUBLICATIONS = {
- "generated": "2026-12-19",
+ "generated": "2026-12-28",
  "sources": {
   "list": "Google Scholar CSV",
   "doi": "ORCID 0000-0002-4422-4482"
@@ -78,7 +78,7 @@ window.PUBLICATIONS = {
    "award": null,
    "thesis": null,
    "note": null,
-   "citations": 2,
+   "citations": 3,
    "selected": null,
    "selectedOrder": null
   },
