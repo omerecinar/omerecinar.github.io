@@ -40,6 +40,36 @@ window.PUBLICATIONS = {
    "listOrder": null
   },
   {
+   "id": "p21",
+   "title": "Physical Artificial Intelligence in the Transition from Industry 4.0 to 5.0: Current Applications and Trends",
+   "authors": [
+    {
+     "name": "Ö. E. Çınar",
+     "me": true
+    }
+   ],
+   "venue": "Bilişim Teknolojileri Dergisi",
+   "event": null,
+   "volume": "19",
+   "number": "100. Yıl Özel Sayısı",
+   "pages": "167-182",
+   "year": 2026,
+   "publisher": "Gazi Üniversitesi",
+   "category": "journal_intl",
+   "doi": "10.17671/gazibtd.2091294",
+   "doiSource": "orcid",
+   "url": null,
+   "isbn": null,
+   "index": [],
+   "award": null,
+   "thesis": null,
+   "note": null,
+   "citations": 0,
+   "selected": true,
+   "selectedOrder": 2,
+   "listOrder": 0
+  },
+  {
    "id": "p13",
    "title": "Confidence and Uncertainty Aware Deep Learning for Reliable Grape Leaf Disease Diagnosis Under Real World Field Conditions",
    "authors": [
@@ -127,10 +157,7 @@ window.PUBLICATIONS = {
     "en": "Second Award, Oral Presentation"
    },
    "thesis": null,
-   "note": {
-    "tr": "Özet bildiri",
-    "en": "Abstract"
-   },
+   "note": null,
    "citations": null,
    "selected": null,
    "selectedOrder": null,
@@ -391,7 +418,7 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 0,
    "selected": true,
-   "selectedOrder": 2,
+   "selectedOrder": 3,
    "listOrder": null
   },
   {

@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Scholar CSV'sinde bulunmayan bilgileri burada tamamlarsın. Anahtar: yayın başlığının ilk kelimeleri (büyük/küçük harf ve noktalama önemsiz). category: journal_intl | journal_natl | conf_intl | conf_natl | book | thesis. _yazar_adlari: Scholar'ın Türkçe karaktersiz yazdığı soyadlarını düzeltir. Kategori yazmazsan betik CSV'ye bakarak kendisi tahmin eder. doi: ORCID'de yoksa kullanılır (ORCID'deki DOI her zaman önceliklidir). index: CV'deki indeks bilgisi. selected: true/false ile ana sayfadaki Seçilmiş yayınlar listesine elle ekle/çıkar (varsayılan: atıf almış olanlar); selectedOrder: 1, 2… o listede en üste sabitler.",
+  "_aciklama": "Scholar CSV'sinde bulunmayan bilgileri burada tamamlarsın. Anahtar: yayın başlığının ilk kelimeleri (büyük/küçük harf ve noktalama önemsiz). category: journal_intl | journal_natl | conf_intl | conf_natl | book | thesis. _yazar_adlari: Scholar'ın Türkçe karaktersiz yazdığı soyadlarını düzeltir. Kategori yazmazsan betik CSV'ye bakarak kendisi tahmin eder. doi: ORCID'de yoksa kullanılır (ORCID'deki DOI her zaman önceliklidir). index: CV'deki indeks bilgisi. selected: true/false ile ana sayfadaki Seçilmiş yayınlar listesine elle ekle/çıkar (varsayılan: atıf almış olanlar); selectedOrder: 1, 2… o listede en üste sabitler; listOrder: 0 yayını Yayınlar sayfasında aynı yılın en üstüne alır.",
 
   "_yazar_adlari": { "Gunes": "Güneş", "Guldemir": "Güldemir", "Ergun": "Ergün", "Okumus": "Okumuş" },
 
@@ -87,7 +87,7 @@
     "index": ["TR Dizin"]
   },
   "Stage Migration, Treatment Patterns, and Machine Learning-Based Prediction": {
-    "selected": true, "selectedOrder": 2,
+    "selected": true, "selectedOrder": 3,
     "category": "journal_intl",
     "publisher": "MDPI",
     "index": ["SCI-E", "Scopus"]
@@ -101,7 +101,14 @@
     "url": "assets/papers/ozsaban-2026-trakeal-aspirasyon-simulasyon.pdf",
     "category": "conf_intl",
     "event": "Antalya, Türkiye, 2–5 Aralık 2026",
-    "award": { "tr": "Sözel Bildiri İkincilik Ödülü", "en": "Second Award, Oral Presentation" },
-    "note": { "tr": "Özet bildiri", "en": "Abstract" }
+    "award": { "tr": "Sözel Bildiri İkincilik Ödülü", "en": "Second Award, Oral Presentation" }
+  },
+
+  "Physical Artificial Intelligence in the Transition from Industry 4.0": {
+    "category": "journal_intl",
+    "doi": "10.17671/gazibtd.2091294",
+    "publisher": "Gazi Üniversitesi",
+    "listOrder": 0,
+    "selected": true, "selectedOrder": 2
   }
 }
