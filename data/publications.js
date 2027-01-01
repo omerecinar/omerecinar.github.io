@@ -1,7 +1,7 @@
 /* OTOMATİK ÜRETİLDİ – elle düzenleme. Değişiklik için data/scholar_citations.csv ve data/overrides.json
    dosyalarını düzenleyip `python3 tools/build_publications.py` çalıştır. */
 window.PUBLICATIONS = {
- "generated": "2026-12-28",
+ "generated": "2027-01-01",
  "sources": {
   "list": "Google Scholar CSV",
   "doi": "ORCID 0000-0002-4422-4482"
@@ -36,7 +36,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 0,
    "selected": true,
-   "selectedOrder": 1
+   "selectedOrder": 1,
+   "listOrder": null
   },
   {
    "id": "p13",
@@ -80,7 +81,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 3,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p20",
@@ -131,7 +133,8 @@ window.PUBLICATIONS = {
    },
    "citations": null,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p9",
@@ -164,7 +167,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 2,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p10",
@@ -199,9 +203,10 @@ window.PUBLICATIONS = {
    "award": null,
    "thesis": null,
    "note": null,
-   "citations": 0,
+   "citations": 1,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p15",
@@ -241,7 +246,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 0,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p17",
@@ -284,7 +290,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 0,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p19",
@@ -317,7 +324,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 0,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p16",
@@ -346,7 +354,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": null,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p18",
@@ -382,7 +391,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 0,
    "selected": true,
-   "selectedOrder": 2
+   "selectedOrder": 2,
+   "listOrder": null
   },
   {
    "id": "p12",
@@ -422,7 +432,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 0,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p11",
@@ -454,7 +465,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 0,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p7",
@@ -483,7 +495,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": null,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p8",
@@ -512,7 +525,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 1,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p4",
@@ -556,7 +570,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 5,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p5",
@@ -598,9 +613,10 @@ window.PUBLICATIONS = {
    "award": null,
    "thesis": null,
    "note": null,
-   "citations": 56,
+   "citations": 57,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p6",
@@ -635,7 +651,8 @@ window.PUBLICATIONS = {
    },
    "citations": null,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p3",
@@ -676,7 +693,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 5,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p1",
@@ -709,7 +727,8 @@ window.PUBLICATIONS = {
    "note": null,
    "citations": 1,
    "selected": false,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   },
   {
    "id": "p2",
@@ -744,7 +763,8 @@ window.PUBLICATIONS = {
    },
    "citations": null,
    "selected": null,
-   "selectedOrder": null
+   "selectedOrder": null,
+   "listOrder": null
   }
  ]
 };
