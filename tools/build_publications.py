@@ -140,9 +140,10 @@ def main():
             "citations": None,
             "selected": ov.get("selected"),
             "selectedOrder": ov.get("selectedOrder"),
+            "listOrder": ov.get("listOrder"),
         })
 
-    items.sort(key=lambda p: (-(p["year"] or 0), p["title"]))
+    items.sort(key=lambda p: (-(p["year"] or 0), p["listOrder"] if p["listOrder"] is not None else 1, p["title"]))
     out = ROOT / "data/publications.js"
     old_cites = {}
     if out.exists():
